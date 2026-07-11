@@ -1,13 +1,12 @@
 # AeroGrid — Wind Turbine Anomaly Detection
 
-A 24-hour engineering brief completed as part of the Bright Network Innovation Engineering & UK (IEUK) programme, where I had to identify which turbines in a wind farm were failing using raw telemetry data — and explain why, under a hard deadline.
+A 24-hour engineering brief completed as part of the Bright Network Innovation Engineering & UK (IEUK) programme, where I had to identify which turbines in a wind farm were failing using raw telemetry data and explain why, under a hard deadline.
 
 ## Problem
 AeroGrid needed to know which turbines in their fleet were showing anomalous behaviour before it became a costly failure. I was given raw sensor telemetry and had 24 hours to investigate, build a working solution, and document my reasoning like I would for a real engineering team.
 
 ## Approach
-- Explored the telemetry data with pandas to understand normal vs. abnormal turbine behaviour
-- Identified **T-04** and **T-07** as the anomalous turbines based on [brief note on what signal — e.g. deviation in output/vibration/temperature patterns]
+- Explored the telemetry data with pandas to understand normal vs. abnormal turbine behaviour - Identified **T-04** and **T-07** as the anomalous turbines based on [brief note on what signal e.g. deviation in output/vibration/temperature patterns]
 - Built a very simple Python script to flag anomalies programmatically rather than by eye
 - Containerised the solution with Docker so it could run consistently outside my own machine
 - Produced an architecture diagram and a written engineering report explaining the reasoning, not just the result
