@@ -18,7 +18,7 @@ Correctly identified turbines T-04 and T-07 as failing, submitted on time with f
 Python, pandas, Docker
 
 ## What's in this repo
-- `[script name].py` — main analysis script
+- `aerogridscript.py` — main analysis script
 - `Dockerfile` — containerisation setup
 - `architecture-diagram.[png/pdf]` — system overview
 - `engineering-report.[pdf/md]` — full write-up of approach and findings
