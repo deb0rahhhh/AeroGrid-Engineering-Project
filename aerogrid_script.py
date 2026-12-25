@@ -10,7 +10,7 @@ print(df.isna().sum())
 #Confirm the numeric columns are read as numbers and not text
 print(df.dtypes)
 
-#This is to calculate the avg temp for each turbine across the 24hr sample timeframe
+#This is to calculate the avg temp for each turbine across the whole sample
 temp_avg= df.groupby('turbine_id')['temperature_c'].mean()
 print(temp_avg)
 
